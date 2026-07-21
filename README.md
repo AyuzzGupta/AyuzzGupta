@@ -121,14 +121,6 @@ Full-stack MERN app with real-time portfolio tracking — led a team of 4.
 
 ---
 
-## What I'm Exploring
-▓▓▓▓▓▓▓▓▓▓░░░░░ AI/ML & Data Analysis [feature engineering, model tuning]
-▓▓▓▓▓▓▓▓▓░░░░░░ Climate Intelligence [PowerBI dashboards, carbon tools]
-▓▓▓▓▓▓▓▓░░░░░░░ Advanced MERN Stack [going deeper into the stack]
-▓▓▓▓▓▓▓▓▓▓▓░░░░ Data Structures & Algo [sharpening problem solving]
-
----
-
 ## Let's Connect
 
 Always open to collaborating on interesting projects and learning new technologies.
